@@ -42,4 +42,18 @@ public class FactorialApp {
         return result;
     }
 
+    /**
+     * Calculates the factorial of a given integer n using recursion.
+     *
+     * @param n the integer for which to calculate the factorial
+     * @return the factorial of n
+     */
+    public static int factoRecursive(int n) {
+        if (n == 0) {
+            return 1;
+        }
+
+        return n * factoRecursive(n - 1);
+    }
+
 }
