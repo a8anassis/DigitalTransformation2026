@@ -10,6 +10,8 @@ import java.util.Scanner;
  * In the main method the user inserts two ints,
  * the base and the power, then the power method
  * is invoked and then the user gets feedback.
+ *
+ * For example, if the user inserts 2 ^ 3, the output will be 8.
  */
 public class PowerApp {
 
@@ -29,11 +31,18 @@ public class PowerApp {
         System.out.println("The factorial of " + base + " is " + result);
     }
 
+    /**
+     * Calculates the power of a given integer base raised to a given integer power.
+     *
+     * @param base  the base integer
+     * @param power the exponent integer
+     * @return the result of base raised to the power
+     */
     public static int power(int base, int power) {
         int result = 1;
 
         for (int i = 1; i <= power; i++) {
-            result = result * i;
+            result *= base;        // result = result * base
         }
 
         return result;

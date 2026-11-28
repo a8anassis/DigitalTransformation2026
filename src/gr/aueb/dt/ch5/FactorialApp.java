@@ -26,11 +26,17 @@ public class FactorialApp {
         System.out.println("The factorial of " + n + " is " + result);
     }
 
+    /**
+     * Calculates the factorial of a given integer n.
+     *
+     * @param n the integer for which to calculate the factorial
+     * @return the factorial of n
+     */
     public static int facto(int n) {
         int result = 1;
 
         for (int i = 1; i <= n; i++) {
-            result *= i;    // result = result * i
+            result *= i;                // result = result * i
         }
 
         return result;
